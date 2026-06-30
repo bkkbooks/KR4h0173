@@ -1,0 +1,334 @@
+canonical_identifier: bkk:krp/KR4h0173/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR4h0173/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 全上古三代秦漢三國六朝文
+  identifiers:
+    krp: KR4h0173
+  tags:
+    kr-categories: KR4h
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR4h0173.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR4h0173_001-CHANT.yaml, hash: 'sha256:bd82f7776da00748da8ea1b5709bc0b322531727d6b2b6831bedc47b5585b668'}
+  - {seq: 2, filename: KR4h0173_002-CHANT.yaml, hash: 'sha256:a712f40d46736171655316268d846f401d6b037cbd78c8661fc47ef5b39292fe'}
+  - {seq: 3, filename: KR4h0173_003-CHANT.yaml, hash: 'sha256:1dda60c1f6467d696f3048a5b37979b1729c56daf1a194672c1297279052b2cf'}
+  - {seq: 4, filename: KR4h0173_004-CHANT.yaml, hash: 'sha256:aef5b2da81c1f72b0b76f2f6c2f66d15319fa6833b10d505d5f2ba27e403e814'}
+  - {seq: 5, filename: KR4h0173_005-CHANT.yaml, hash: 'sha256:1bbbafc4c86a6f20a6dd8e94f755c23eb745408b43046c273baf9045453badd5'}
+  - {seq: 6, filename: KR4h0173_006-CHANT.yaml, hash: 'sha256:641076580077f34b054b93c4c50760a6935047c51a7729cbb0f8a19861d84671'}
+  - {seq: 7, filename: KR4h0173_007-CHANT.yaml, hash: 'sha256:fd864d865f822ea582473dbe91ccaf65e0bd24479530fef99d8f79e51087ff3b'}
+  - {seq: 8, filename: KR4h0173_008-CHANT.yaml, hash: 'sha256:a748b8be57164eab0f408af2b9bdc26715e25dff3b20045d269d5e752035d925'}
+  - {seq: 9, filename: KR4h0173_009-CHANT.yaml, hash: 'sha256:d85638fe7e5d4d916866d28dbadfcd67e2eb24a70c0d89883526f0479beb8c2b'}
+  - {seq: 10, filename: KR4h0173_010-CHANT.yaml, hash: 'sha256:5f6150fb4a5db97044850f4c5e616a37028f8fddb9bb17bf40abeb8c7e6af1e5'}
+  - {seq: 11, filename: KR4h0173_011-CHANT.yaml, hash: 'sha256:a1cc56ac4305715c96f5e7d7545f331566dd975e938adf87a8de437d01bbe136'}
+  - {seq: 12, filename: KR4h0173_012-CHANT.yaml, hash: 'sha256:0ba90f7dc78a7fb1498835406509d47acc4fde79edefc82739fc740ff9e1c89e'}
+  - {seq: 13, filename: KR4h0173_013-CHANT.yaml, hash: 'sha256:e887840b9026f5be89090fbf096618ca607254645a869e20aeb5abecee841676'}
+  - {seq: 14, filename: KR4h0173_014-CHANT.yaml, hash: 'sha256:3629c8f56664da484b85734d70a8b1968a4ae13c69f41501e5f6629a9e098f55'}
+  - {seq: 15, filename: KR4h0173_015-CHANT.yaml, hash: 'sha256:6f2415ab76646c9ae41fa7a8eb1bf06fbc19a2a6169cafde4d05b569088ffed1'}
+  - {seq: 16, filename: KR4h0173_016-CHANT.yaml, hash: 'sha256:10507662d3a3280c14c3ac1869587aeb4c10c6860150bbd2f0c36360fdb9b7c9'}
+  - {seq: 17, filename: KR4h0173_017-CHANT.yaml, hash: 'sha256:d55ddfe951eafc73b3545e708d73db01915367f90b6a8866068648275091103c'}
+  - {seq: 18, filename: KR4h0173_018-CHANT.yaml, hash: 'sha256:daf00041096a6a0d5f86cf748e6bf72d0862a642cddeeac005d46b400c9bad7c'}
+  - {seq: 19, filename: KR4h0173_019-CHANT.yaml, hash: 'sha256:ab13a6fcc1e6854a1d331c49efa38fb479eb8549516bc32a7ecfb624afc0249f'}
+  - {seq: 20, filename: KR4h0173_020-CHANT.yaml, hash: 'sha256:8cf9f1217132cafd3033dbcb2ce0efe343214869089495a03b1d451794770788'}
+  - {seq: 21, filename: KR4h0173_021-CHANT.yaml, hash: 'sha256:46caf4af396dea1d7e97ccf646fc70f052d8676a9c5efd8afbeb776c3589f9b3'}
+  - {seq: 22, filename: KR4h0173_022-CHANT.yaml, hash: 'sha256:8d88549842bfdc2dcdf7474d790191e5d2c182e7d9a4e93318a3a0923da8ef42'}
+  - {seq: 23, filename: KR4h0173_023-CHANT.yaml, hash: 'sha256:26a8f8fe8a545a4a390120768ca8b163da3bb26558c590d7b608bd9275dfcf3f'}
+  - {seq: 24, filename: KR4h0173_024-CHANT.yaml, hash: 'sha256:62b6fd2fb840c37cdbdc5a3760f3490861dd11da71ac2e11dbc3f45362eea3c5'}
+  - {seq: 25, filename: KR4h0173_025-CHANT.yaml, hash: 'sha256:7acf330de075489b238a35fc36f5430a83aacacc4f22fdab15ef9d00d99e5373'}
+  - {seq: 26, filename: KR4h0173_026-CHANT.yaml, hash: 'sha256:579e0241fe5f48794c8ffdc735578f60bce5b95f8dc0a48837aff1b7883c96b7'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4h0173_001-CHANT.markers.yaml, hash: 'sha256:dca5031d7eb2d2a4138ce3253ec263c7e0b08e23b29a48df534085e0e743318c'}
+  - {seq: 2, role: markers, filename: assets/KR4h0173_002-CHANT.markers.yaml, hash: 'sha256:43b3ff7d4f71e5d7aaf5e73efcd2d77d988ebc87ce423ccb95459c9f93774976'}
+  - {seq: 3, role: markers, filename: assets/KR4h0173_003-CHANT.markers.yaml, hash: 'sha256:fba5326c2bb7d3e7a4e278665b33d75f2e8b7c6ea9fc87c737e1ac454cf26797'}
+  - {seq: 4, role: markers, filename: assets/KR4h0173_004-CHANT.markers.yaml, hash: 'sha256:32e9d4e36152ac57873e4287f1eb8f6f6a7557f867195cad1385b85bce8fff20'}
+  - {seq: 5, role: markers, filename: assets/KR4h0173_005-CHANT.markers.yaml, hash: 'sha256:ac6017d637a9e7c3b80af6e0978610e2593777a54b9f98bd9756a13490ba870f'}
+  - {seq: 6, role: markers, filename: assets/KR4h0173_006-CHANT.markers.yaml, hash: 'sha256:0b3d78560da0c3d4ae736db98c88eada1fb1d767b1a2c6c28429dfb066c980c2'}
+  - {seq: 7, role: markers, filename: assets/KR4h0173_007-CHANT.markers.yaml, hash: 'sha256:1ad2c818dad5a24715f2eff8359a6b37a7af6f6560e375779bdc697ee3b86572'}
+  - {seq: 8, role: markers, filename: assets/KR4h0173_008-CHANT.markers.yaml, hash: 'sha256:588e0bca6bd7a04fe31919724f752d1997b0ccd82245dc382597a0a2d39b41f8'}
+  - {seq: 9, role: markers, filename: assets/KR4h0173_009-CHANT.markers.yaml, hash: 'sha256:1040cda585e7dc4a3a784e49ad40a30b854485c417f82ea09297a3e7bfd3002a'}
+  - {seq: 10, role: markers, filename: assets/KR4h0173_010-CHANT.markers.yaml, hash: 'sha256:99c04468683e7fa72f9cb6d6f8dacee911abae8b519e4e3633a8dcabb4c6d73a'}
+  - {seq: 11, role: markers, filename: assets/KR4h0173_011-CHANT.markers.yaml, hash: 'sha256:caba8e0c90d66b3cf6569d49e16c502f94e8653aef8049e278e562a011835a68'}
+  - {seq: 12, role: markers, filename: assets/KR4h0173_012-CHANT.markers.yaml, hash: 'sha256:aa505772e4bec27617d54c380c55464affbd329a185c7ddef555676c8b833ef7'}
+  - {seq: 13, role: markers, filename: assets/KR4h0173_013-CHANT.markers.yaml, hash: 'sha256:64fcd3df62c405f5ed856ef32bf6d9f39ebb5691670b061f3dfc0483962ccef1'}
+  - {seq: 14, role: markers, filename: assets/KR4h0173_014-CHANT.markers.yaml, hash: 'sha256:e4335afc6677fd806e6005d02e09a43d8bb90aae2cbc176d9fb5a04c592629a4'}
+  - {seq: 15, role: markers, filename: assets/KR4h0173_015-CHANT.markers.yaml, hash: 'sha256:01b934dcee9ee2578053aa1bf088b16f53fb674c258896ddb8a4022a357ab8bb'}
+  - {seq: 16, role: markers, filename: assets/KR4h0173_016-CHANT.markers.yaml, hash: 'sha256:627b4a96efc494911651ce8708ff1096c7b3ed27370540e166bbb87b1f5b13d4'}
+  - {seq: 17, role: markers, filename: assets/KR4h0173_017-CHANT.markers.yaml, hash: 'sha256:1549d83dc69b5766ae78ee5e9ae85ecadd25111e69754d4750af053d3b09409c'}
+  - {seq: 18, role: markers, filename: assets/KR4h0173_018-CHANT.markers.yaml, hash: 'sha256:45e218b487d18fa7eabb109cb351a60378b399c36f7cf3727a16cc406a413587'}
+  - {seq: 19, role: markers, filename: assets/KR4h0173_019-CHANT.markers.yaml, hash: 'sha256:dd2d8ac31718df3f488844baf95c35ffde95f7489d116b9a3720286130eac79d'}
+  - {seq: 20, role: markers, filename: assets/KR4h0173_020-CHANT.markers.yaml, hash: 'sha256:1759adda8af32707f60f1074462280edfe99cd4ce2a6e104e1b0469d2d3882af'}
+  - {seq: 21, role: markers, filename: assets/KR4h0173_021-CHANT.markers.yaml, hash: 'sha256:fec59e63e2d2fbf096edf29748b21f88be395c4a8027f460b26c1db5d70daf13'}
+  - {seq: 22, role: markers, filename: assets/KR4h0173_022-CHANT.markers.yaml, hash: 'sha256:9dd4a5ebcbcd6b89536ac105c9d2c9fbca7f6ec8fc9712d37f1cd27aa5a8a784'}
+  - {seq: 23, role: markers, filename: assets/KR4h0173_023-CHANT.markers.yaml, hash: 'sha256:08f2a26dbc6cc876016e07b454ece72e24ba11b61a940f25c82ebcfdf074c378'}
+  - {seq: 24, role: markers, filename: assets/KR4h0173_024-CHANT.markers.yaml, hash: 'sha256:2e8bfef8458c08a7b9dac083caabfaa91a4bdb3aa499a7eafff86728524ebe77'}
+  - {seq: 25, role: markers, filename: assets/KR4h0173_025-CHANT.markers.yaml, hash: 'sha256:8c20b94b64485c615ff4dcc295714c0d7f8212dedcddc30989e6c01983ef3f4e'}
+  - {seq: 26, role: markers, filename: assets/KR4h0173_026-CHANT.markers.yaml, hash: 'sha256:5f9109324faf9699cb5d63dab2264c55a842d288989f3488e48fd2a81ae4e606'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4h0173_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 2733
+  label: 高帝
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4h0173_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 4395
+  label: 高帝
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4h0173_CHANT_003-1a.1-h
+    span:
+    - body
+    - 0
+    - 4791
+  label: 武帝
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4h0173_CHANT_004-1a.1-h
+    span:
+    - body
+    - 0
+    - 4338
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4h0173_CHANT_005-1a.1-h
+    span:
+    - body
+    - 0
+    - 4457
+  label: 鬱林王
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR4h0173_CHANT_006-1a.1-h
+    span:
+    - body
+    - 0
+    - 4820
+  label: 文安王后
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR4h0173_CHANT_007-1a.1-h
+    span:
+    - body
+    - 0
+    - 7330
+  label: 竟陵王子良
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR4h0173_CHANT_008-1a.1-h
+    span:
+    - body
+    - 0
+    - 8218
+  label: 蕭景先
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR4h0173_CHANT_009-1a.1-h
+    span:
+    - body
+    - 0
+    - 4221
+  label: 王儉
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR4h0173_CHANT_010-1a.1-h
+    span:
+    - body
+    - 0
+    - 5507
+  label: 王儉
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR4h0173_CHANT_011-1a.1-h
+    span:
+    - body
+    - 0
+    - 5333
+  label: 王儉
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR4h0173_CHANT_012-1a.1-h
+    span:
+    - body
+    - 0
+    - 5515
+  label: 王奐
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR4h0173_CHANT_013-1a.1-h
+    span:
+    - body
+    - 0
+    - 5063
+  label: 王融
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR4h0173_CHANT_014-1a.1-h
+    span:
+    - body
+    - 0
+    - 4593
+  label: 褚淵
+  type: section
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR4h0173_CHANT_015-1a.1-h
+    span:
+    - body
+    - 0
+    - 6668
+  label: 張融
+  type: section
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR4h0173_CHANT_016-1a.1-h
+    span:
+    - body
+    - 0
+    - 5835
+  label: 祖沖之
+  type: section
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR4h0173_CHANT_017-1a.1-h
+    span:
+    - body
+    - 0
+    - 4954
+  label: 柳世隆
+  type: section
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR4h0173_CHANT_018-1a.1-h
+    span:
+    - body
+    - 0
+    - 6567
+  label: 虞玩之
+  type: section
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR4h0173_CHANT_019-1a.1-h
+    span:
+    - body
+    - 0
+    - 5667
+  label: 孔稚珪
+  type: section
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR4h0173_CHANT_020-1a.1-h
+    span:
+    - body
+    - 0
+    - 5928
+  label: 徐孝嗣
+  type: section
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR4h0173_CHANT_021-1a.1-h
+    span:
+    - body
+    - 0
+    - 4225
+  label: 曹虎
+  type: section
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR4h0173_CHANT_022-1a.1-h
+    span:
+    - body
+    - 0
+    - 3678
+  label: 顧歡
+  type: section
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR4h0173_CHANT_023-1a.1-h
+    span:
+    - body
+    - 0
+    - 5718
+  label: 謝朓
+  type: section
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR4h0173_CHANT_024-1a.1-h
+    span:
+    - body
+    - 0
+    - 3311
+  label: 王祐
+  type: section
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR4h0173_CHANT_025-1a.1-h
+    span:
+    - body
+    - 0
+    - 3706
+  label: 王植
+  type: section
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR4h0173_CHANT_026-1a.1-h
+    span:
+    - body
+    - 0
+    - 10917
+  label: 闕名
+  type: section
+  level: 1
+hash: sha256:87d9ce495bcb2fc74f3300ab4bda4c4a830feb919c6a825fa3b7dcb3311d9df8
